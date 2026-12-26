@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="28" viewBox="0 0 300 28">
+  <path d="M0 14H121 M179 14H300" stroke="#738783" stroke-opacity=".55"/>
+  <path d="M118 14l3-3 3 3-3 3z M176 14l3-3 3 3-3 3z" fill="#b08a51"/>
+  <text x="150" y="20" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#ae8448">III</text>
+</svg>

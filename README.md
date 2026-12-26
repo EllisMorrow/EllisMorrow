@@ -5,62 +5,60 @@
   <em>Human Agency · Long Horizons · Loose Coupling · Modularity · Clarity · Continuity</em>
 </p>
 
-<p align="center">To preserve knowledge, extend human agency, and build for the long horizon.</p>
-
 <br />
 
-<h3 align="center"><img src="chapter-1.svg" alt="I" /><br />Core Projects</h3>
+<h3 align="center"><img src="chapter-1.svg" alt="I" /><br />Principal Works</h3>
 
 <p><em>Knowledge &amp; Intelligence</em></p>
 
 <p>
   <sub>01</sub> &nbsp; <strong><a href="https://github.com/EllisMorrow/Caelune">Caelune</a></strong><br />
-  Search your private documents locally, from Markdown notes to PDFs.
+  Local-first retrieval for private knowledge.
 </p>
 
 <p>
   <sub>02</sub> &nbsp; <strong><a href="https://github.com/EllisMorrow/KV-Tree">KV-Tree</a></strong><br />
-  Turn Markdown outlines into structured vocabulary lists.
+  A converter from Markdown outlines to vocabulary lists.
 </p>
 
 <p>
   <sub>03</sub> &nbsp; <strong><a href="https://github.com/EllisMorrow/LindyAssistant">Lindy Assistant</a></strong><br />
-  Explore research questions through your own notes and experience.
+  A personal research assistant rooted in accumulated knowledge and experience.
 </p>
 
 <p>
   <sub>04</sub> &nbsp; <strong><a href="https://github.com/EllisMorrow/obsidian-block-reference-enhancer">Block Reference Enhancer</a></strong><br />
-  Reference and embed individual blocks in Obsidian, Logseq-style.
+  Logseq-style block references and embeds for Obsidian.
 </p>
 
 <p><em>Writing &amp; Input</em></p>
 
 <p>
   <sub>05</sub> &nbsp; <strong><a href="https://github.com/EllisMorrow/QuickKV">QuickKV</a></strong><br />
-  Complete Chinese phrases and expand shortcuts as you type.
+  Text expansion and autocompletion for Chinese writing.
 </p>
 
 <p><em>Speech &amp; Reading</em></p>
 
 <p>
   <sub>06</sub> &nbsp; <strong><a href="https://github.com/EllisMorrow/jianvox-offline-tts">JianVox</a></strong><br />
-  Listen to selected text offline or save it as an MP3.
+  Offline speech synthesis for reading and listening.
 </p>
 
 <p>
   <sub>07</sub> &nbsp; <strong><a href="https://github.com/EllisMorrow/Anki-TTS-Edge">Anki TTS Edge</a></strong><br />
-  Create audio for Anki cards or read along with highlighted text.
+  Audio for Anki flashcards and synchronized highlighting for reading.
 </p>
 
 <br />
 
-<h3 align="center"><img src="chapter-2.svg" alt="II" /><br />Other Projects</h3>
+<h3 align="center"><img src="chapter-2.svg" alt="II" /><br />Further Works</h3>
 
 <p><em>Themes &amp; Extensions</em></p>
 
 <p>
   <sub>08</sub> &nbsp; <a href="https://github.com/EllisMorrow?tab=repositories&amp;q=tine-theme-">Tine Prism Themes</a><br />
-  30 color themes adapted for Tine.
+  A collection of 30 color themes for Tine.
 </p>
 
 <p>
@@ -70,34 +68,34 @@
 
 <p>
   <sub>10</sub> &nbsp; <a href="https://github.com/EllisMorrow/logseq-property-viewer">Logseq Property Viewer</a><br />
-  Query and summarize page properties.
+  Property queries and statistics for Logseq graphs.
 </p>
 
 <p>
   <sub>11</sub> &nbsp; <a href="https://github.com/EllisMorrow/logseq-word-count-plugin">Logseq Word Count</a><br />
-  Count words on a Logseq page.
+  A word counter for individual Logseq pages.
 </p>
 
 <p><em>Migration &amp; Learning</em></p>
 
 <p>
   <sub>12</sub> &nbsp; <a href="https://github.com/EllisMorrow/Logseq-to-Obsidian">Logseq to Obsidian</a><br />
-  Preserve block references and page properties.
+  A migration workflow that preserves block references and page properties.
 </p>
 
 <p>
   <sub>13</sub> &nbsp; <a href="https://github.com/EllisMorrow/Logseq-to-Orca-note">Logseq to Orca Note</a><br />
-  Move a Logseq graph into Orca Note.
+  Logseq graph migration to Orca Note.
 </p>
 
 <p>
   <sub>14</sub> &nbsp; <a href="https://github.com/EllisMorrow/logseq-plugin-tutorial">Logseq Plugin Tutorial</a><br />
-  Learn to build plugins with AI.
+  A practical introduction to AI-assisted plugin development.
 </p>
 
 <br />
 
-<h3 align="center"><img src="chapter-3.svg" alt="III" /><br />On Hold</h3>
+<h3 align="center"><img src="chapter-3.svg" alt="III" /><br />Works on Hold</h3>
 
 <p>
   <sub>15</sub> &nbsp; <a href="https://github.com/EllisMorrow/EvoNote">EvoNote</a><br />
@@ -106,7 +104,7 @@
 
 <p>
   <sub>16</sub> &nbsp; <a href="https://github.com/EllisMorrow/Mistral_AI_PDF_OCR">Mistral PDF OCR</a><br />
-  Convert scanned books to Markdown with images.
+  OCR for scanned books with illustrated Markdown output.
 </p>
 
 <br />

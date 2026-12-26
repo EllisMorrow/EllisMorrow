@@ -1,4 +1,4 @@
-<img alt="开放的秩序" src="https://github.com/user-attachments/assets/07b6780a-70a5-4a51-ab05-66fe9d96eea1" />
+<img alt="The Order of Silence — a stone arcade overlooking a mountain lake" src="the-order-of-silence.png" />
 
 
 <p align="center">
